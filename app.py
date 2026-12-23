@@ -13,7 +13,11 @@ st.set_page_config(
 
 st.title("💀 Health Assistant")
 st.caption("Ask general health-related questions.")
+# Header with two logos
+col2, col3 = st.columns([4, 1])
 
+with col3:
+    st.image("images.jpg", width=200)
 if not api_key:
     st.error("API key not found. Add GROQ_API_KEY to your .env file.")
     st.stop()
